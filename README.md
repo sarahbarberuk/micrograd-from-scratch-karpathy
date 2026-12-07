@@ -4,7 +4,6 @@ Purpose: Ahead of an attempt to build an LLM from scratch, I needed to refresh m
 
 Following [Karpathy's tutorial](https://www.youtube.com/watch?v=VMj-3S1tku0), I built a tiny autograd engine & neural net from scratch
 
-Part 1 shows my learning in steps
-Part 2 is the finished product
+Part 1 shows my learning in steps, whereas part 2 is the finished product
 
 This was all done in Sep 2026
