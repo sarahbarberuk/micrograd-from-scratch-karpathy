@@ -6,3 +6,5 @@ Following [Karpathy's tutorial](https://www.youtube.com/watch?v=VMj-3S1tku0), I 
 
 Part 1 shows my learning in steps
 Part 2 is the finished product
+
+This was all done in Sep 2026
